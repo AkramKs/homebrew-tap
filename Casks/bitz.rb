@@ -1,6 +1,6 @@
 cask "bitz" do
-  version "1.1.1"
-  sha256 "ae057554eae17201b4224b0473951ee24070e3a52423567d591d3cdcea083051"
+  version "1.1.2"
+  sha256 "63daff1a8196e2d15605abc61b2bc8236baf19b61e51a8e9d01eb30c2079ef9a"
 
   url "https://github.com/AkramKs/bitz-releases/releases/download/v#{version}/Bitz.dmg"
   name "Bitz"
