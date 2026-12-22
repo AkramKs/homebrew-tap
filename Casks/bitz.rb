@@ -1,6 +1,6 @@
 cask "bitz" do
-  version "1.2.0"
-  sha256 "a69054e75e5514b5e156c9d42665e58c6e4378effb11a13d3e989d83be02845b"
+  version "1.3.0"
+  sha256 "881760a55fd71467841d02bb3ca3a82f78903ea7f88546b1bed2feed1cfaeae3"
 
   url "https://github.com/AkramKs/bitz-releases/releases/download/v#{version}/Bitz.dmg"
   name "Bitz"
@@ -22,8 +22,7 @@ cask "bitz" do
       rmdir: "~/Library/Application Support/Bitz"
 
   caveats <<~EOS
-    Bitz is currently in free Public Beta and uses ad-hoc code signing
-    (Apple Developer ID notarization will follow at commercial launch).
+    Bitz uses ad-hoc code signing (without Apple Developer ID notarization).
 
     If macOS Gatekeeper quarantines or blocks Bitz on first launch
     (macOS 15 Sequoia+ removed the right-click -> Open shortcut), run:
@@ -31,7 +30,7 @@ cask "bitz" do
     Or open:
       System Settings -> Privacy & Security -> Open Anyway
 
-    If Meeting Recorder permissions stop working after a Beta update,
+    If Meeting Recorder permissions stop working after an update,
     toggle Microphone / Screen Recording off and on in System Settings
     -> Privacy & Security, or reset TCC grants with:
       tccutil reset All com.bitz.cybercat
